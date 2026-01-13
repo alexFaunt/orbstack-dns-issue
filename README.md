@@ -15,14 +15,14 @@ OrbStack's automatic DNS resolution for `.k8s.orb.local` domains works from the 
 ./test-orbstack-dns.sh
 ```
 
-If everything is working the output should contain 404 errors both in and out of the container.
+If everything is working the output should contain 200 errors both in and out of the container.
 
 ```
 ======== HOST CHECK ========
-SUCCESS: 404 OK
+SUCCESS: 200 OK
 ======== END HOST CHECK ========
 
 ======== CONTAINER CHECK ========
-SUCCESS: 404 OK
+SUCCESS: 200 OK
 ======== END CONTAINER CHECK ========
 ```
